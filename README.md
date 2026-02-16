@@ -1,0 +1,1 @@
+Analyzed Global Superstore dataset to understand sales performance, profit trends, and customer behavior across different regions. Created interactive dashboards to identify top-performing products, high-profit regions, and loss-making segments. Used data visualization to help in business decision-making.
